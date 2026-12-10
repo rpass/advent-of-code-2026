@@ -24,4 +24,8 @@ if __name__=="__main__":
     with open('day-04-input.txt', 'r') as file:
         inputs = file.read().splitlines()
 
+    print("part 1:")
     print(sum([min_instructions(row) for row in inputs if row]))
+
+    print("part 2:")
+    print(min_instructions("".join(inputs)))
