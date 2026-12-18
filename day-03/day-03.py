@@ -1,3 +1,4 @@
+from pathlib import Path
 import logging
 import sys
 from dataclasses import dataclass
@@ -220,7 +221,7 @@ if __name__=="__main__":
         counted_squares = v3(tree_pattern)
         assert counted_squares == square_count, f"test {test_inputs.index(test)} fail: expected {square_count}, got {counted_squares}"
 
-    with open("day-03-input.txt", 'r') as file:
+    with open(Path(__file__).with_name("input.txt"), 'r') as file:
         the_test = file.read()
         counted_squares = v3(the_test)
         print(f"counted: {counted_squares}")

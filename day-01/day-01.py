@@ -1,3 +1,4 @@
+from pathlib import Path
 from collections import Counter
 
 ## given a list of ints, find the three most common and return their product
@@ -22,7 +23,7 @@ def product(a: int,b: int,c:int) -> int:
 
 if __name__=="__main__":
     inp = []
-    with open("day-01-input.txt") as file:
+    with open(Path(__file__).with_name("input.txt")) as file:
         for line in file:
             inp.append(int(line))
 

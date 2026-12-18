@@ -1,3 +1,4 @@
+from pathlib import Path
 # program obbvb
 # roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
 # ^ initial robot position
@@ -61,7 +62,7 @@ def sort_for_longest(program: list[int]) -> list[int]:
 
 if __name__=="__main__":
     print("day 2")
-    with open("day-02-input.txt", 'r') as file:
+    with open(Path(__file__).with_name("input.txt"), 'r') as file:
         program = file.read()[:-1]
     print(f"program: {program}")
     solution = naive_solve(program)

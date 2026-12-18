@@ -11,4 +11,7 @@ dev = [
 ]
 
 [tool.mypy]
-files = ["day-*.py"]
+files = ["day-*/day-*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["day-*"]

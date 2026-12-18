@@ -1,3 +1,4 @@
+from pathlib import Path
 # p is the length of the instruction pattern
 def is_valid(barcode: str, p: int) -> bool:
     groups = {}
@@ -21,7 +22,7 @@ def min_instructions(barcode: str) -> int:
     return p
 
 if __name__=="__main__":
-    with open('day-04-input.txt', 'r') as file:
+    with open(Path(__file__).with_name("input.txt"), 'r') as file:
         inputs = file.read().splitlines()
 
     print("part 1:")
