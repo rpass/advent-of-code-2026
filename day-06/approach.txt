@@ -1,0 +1,17 @@
+It occurs to me that you can find the center of a square by starting in a corner and travelling along the diagonal.
+
+4--9--2
+|  |  |
+1--6--5
+|  |  |
+3--8--7
+
+In the above example, imagine this square is just the top left corner of a very large square.
+We know that 4-9,2 makes 4 the corner without construting the whole grid.
+Looking at both 9 and 1, they should have 6 in common.
+looking at 6, we can eliminate 9 and 1 as nodes we've already visited, leaving 5 and 8.
+Looking at 5 and 8 we'll find 7 in common.
+However, the puzzle input isn't complete - a line doesn't include all the connections.
+So for this to work we would have to do two passes at least.
+Once for populating a 'neighbours' dict, {4: [9,1]}.
+A second time for identifying the corners and navigating towards the centre.
